@@ -443,7 +443,7 @@ h1 em {
 
 .exp-item {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 260px 1fr;
   gap: 0 3rem;
   padding: 2.25rem 1.25rem;
   border-top: 1px solid var(--line);
@@ -462,13 +462,46 @@ h1 em {
   color: var(--accent);
   font-weight: 500;
   text-transform: uppercase;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.exp-org {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.exp-logo-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.exp-logo-box--light {
+  background: #F4F1FA;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.exp-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .exp-company {
   font-size: 0.95rem;
   color: var(--text);
   font-weight: 500;
+  line-height: 1.3;
 }
 
 .exp-location {

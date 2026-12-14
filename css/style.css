@@ -443,7 +443,7 @@ h1 em {
 
 .exp-item {
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 275px 1fr;
   gap: 0 3rem;
   padding: 2.25rem 1.25rem;
   border-top: 1px solid var(--line);
@@ -472,22 +472,28 @@ h1 em {
 }
 
 .exp-logo-box {
-  width: 48px;
+  width: 64px;
   height: 48px;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 1px solid var(--line);
   background: var(--surface);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6px;
+  padding: 5px;
   flex-shrink: 0;
   overflow: hidden;
 }
 
-.exp-logo-box--light {
-  background: #F4F1FA;
+.exp-logo-box--full {
+  padding: 0;
   border-color: rgba(255, 255, 255, 0.14);
+}
+
+.exp-logo-box--white {
+  background: #FFFFFF;
+  padding: 4px 6px;
+  border-color: rgba(255, 255, 255, 0.18);
 }
 
 .exp-logo {
@@ -495,6 +501,10 @@ h1 em {
   height: 100%;
   object-fit: contain;
   display: block;
+}
+
+.exp-logo--cover {
+  object-fit: cover;
 }
 
 .exp-company {

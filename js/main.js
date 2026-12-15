@@ -117,7 +117,7 @@ const skillCategories = [
     title: 'Technical',
     wide: true,
     tags: [
-      { l: 'AWS (Lambda, DynamoDB, Cognito)', i: 'devicon-amazonwebservices-plain-wordmark colored' },
+      { l: 'AWS (Lambda, DynamoDB, Cognito, SQS, S3)', i: 'devicon-amazonwebservices-plain-wordmark colored' },
       { l: 'Swift / SwiftUI', i: 'devicon-swift-plain colored' },
       { l: 'HTML', i: 'devicon-html5-plain colored' },
       { l: 'CSS', i: 'devicon-css3-plain colored' },

@@ -416,6 +416,11 @@ h1 em {
   line-height: 1;
 }
 
+.stat-prefix {
+  font-size: 0.5em;
+  vertical-align: middle;
+}
+
 .stat-label {
   font-size: 0.78rem;
   color: var(--muted);
@@ -820,6 +825,15 @@ h1 em {
   color: var(--muted);
   line-height: 1.65;
 }
+
+/* ── CERTIFICATIONS ── */
+#certifications {
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+.cert-card { padding: 1.5rem 2rem; }
+.cert-card .recognition-org { margin-bottom: 0; }
 
 /* ── CONTACT ── */
 #contact { background: var(--bg); text-align: center; }

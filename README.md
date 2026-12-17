@@ -1,13 +1,13 @@
 # 💻 William Kesuma - Personal Portfolio
 
-This repository contains the source code for my professional portfolio website. The site showcases my range as a business development and client-facing professional with real technical depth in iOS, cloud, and data - featuring my work from the Apple Developer Academy and my research in Data Science.
+This repository contains the source code for my professional portfolio website. It presents me as a Business Analyst with an Information Systems background (S.Kom, Cum Laude), turning business requirements into specs developers can build, with supporting experience in iOS, cloud, and data - featuring my work at AXRAIL.AI and the Apple Developer Academy and my research in Data Science.
 
 **🌐 Live Demo:** [williamkesuma.vercel.app](https://williamkesuma.vercel.app)
 
 ---
 
 ## 🚀 Overview
-The goal of this project was to create a minimalist, high-performance landing page that reflects my design philosophy: **clean, functional, and data-driven.** It serves as a central hub for my technical projects, AWS certifications, and academic research.
+The goal of this project was to create a minimalist, high-performance landing page that reflects my design philosophy: **clean, functional, and data-driven.** It serves as a central hub for my business analysis work, technical projects, and academic research.
 
 ## 🛠 Tech Stack
 - **Architecture:** HTML5, CSS3, JavaScript (Vanilla)
@@ -17,7 +17,7 @@ The goal of this project was to create a minimalist, high-performance landing pa
 
 ## 📂 Project Structure
 ```bash
-├── assets/         # Downloadable assets (Resume PDF, Certifications)
+├── assets/         # Downloadable CV (PDF)
 ├── css/            # Custom stylesheets & CSS animations
 ├── images/         # Project thumbnails and UI prototypes
 ├── js/             # Carousel logic and smooth-scroll navigation

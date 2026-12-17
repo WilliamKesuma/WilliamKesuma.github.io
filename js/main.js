@@ -75,14 +75,16 @@ function initTypewriter() {
 /* ── 3. SKILLS PILLARS (ALIGNED TO CV) ── */
 const skillCategories = [
   {
-    title: 'Business Analysis',
+    title: 'Business Analysis & ERP',
     tags: [
       { l: 'Requirements Elicitation' },
       { l: 'PRD / BRD Refinement' },
+      { l: 'Functional Design Documents' },
       { l: 'User Stories' },
       { l: 'Acceptance Criteria' },
       { l: 'UAT' },
       { l: 'Stakeholder Management' },
+      { l: 'ERP fundamentals' },
     ],
   },
   {
@@ -92,6 +94,8 @@ const skillCategories = [
       { l: 'Jira', i: 'devicon-jira-plain colored' },
       { l: 'Trello', i: 'devicon-trello-plain colored' },
       { l: 'Miro' },
+      { l: 'Figma', i: 'devicon-figma-plain colored' },
+      { l: 'Lucidchart' },
       { l: 'Cross-functional Team Coordination' },
     ],
   },
@@ -119,6 +123,7 @@ const skillCategories = [
     tags: [
       { l: 'AWS (Lambda, DynamoDB, Cognito, SQS, S3)', i: 'devicon-amazonwebservices-plain-wordmark colored' },
       { l: 'Swift / SwiftUI', i: 'devicon-swift-plain colored' },
+      { l: 'C#', i: 'devicon-csharp-plain colored' },
       { l: 'HTML', i: 'devicon-html5-plain colored' },
       { l: 'CSS', i: 'devicon-css3-plain colored' },
       { l: 'JavaScript', i: 'devicon-javascript-plain colored' },

@@ -2,7 +2,7 @@
 
 This repository contains the source code for my professional portfolio website. The site showcases my range as a business development and client-facing professional with real technical depth in iOS, cloud, and data - featuring my work from the Apple Developer Academy and my research in Data Science.
 
-**🌐 Live Demo:** [Williamkesuma.vercel.app](https://williamkesuma.vercel.app)
+**🌐 Live Demo:** [williamkesuma.vercel.app](https://williamkesuma.vercel.app)
 
 ---
 
@@ -11,7 +11,7 @@ The goal of this project was to create a minimalist, high-performance landing pa
 
 ## 🛠 Tech Stack
 - **Architecture:** HTML5, CSS3, JavaScript (Vanilla)
-- **Deployment:** GitHub Pages
+- **Deployment:** Vercel
 - **Design:** Modern Minimalist (Responsive Design)
 - **Version Control:** Git (managed with professional commit history)
 
